@@ -3,7 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HL Virtual Solutions | Global Talent Connection</title>
+    <meta name="description" content="HL Virtual Solutions - Global virtual assistant and hiring consultancy for US companies. Expert administrative support, property maintenance staff recruitment, and remote business operations.">
+    <meta name="keywords" content="virtual assistant USA, hiring consultancy, property maintenance staff, cleaning services recruitment, administrative support, remote business operations, virtual solutions USA">
+    <meta name="author" content="HL Virtual Solutions">
+    <meta property="og:title" content="HL Virtual Solutions | Global Talent Connection">
+    <meta property="og:description" content="Connecting US companies with skilled professionals for administrative and property maintenance services.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourusername.github.io/hl-virtual-solutions">
+    <meta property="og:image" content="https://yourusername.github.io/hl-virtual-solutions/preview.jpg">
+    <title>HL Virtual Solutions | Virtual Assistant & Hiring Consultancy for US Companies</title>
+    
+    <!-- Google Analytics (adicione seu código aqui) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    
     <style>
         * {
             margin: 0;
@@ -17,7 +35,6 @@
             color: #333;
         }
 
-        /* Header */
         header {
             background: #000;
             color: #fff;
@@ -61,7 +78,6 @@
             color: #ccc;
         }
 
-        /* Hero Section */
         .hero {
             background: linear-gradient(135deg, #000 0%, #1a1a1a 100%);
             color: #fff;
@@ -108,7 +124,6 @@
             box-shadow: 0 10px 25px rgba(255,255,255,0.2);
         }
 
-        /* About Section */
         .about {
             padding: 5rem 2rem;
             background: #fff;
@@ -129,7 +144,6 @@
             color: #555;
         }
 
-        /* Services Section */
         .services {
             padding: 5rem 2rem;
             background: #f8f8f8;
@@ -180,7 +194,6 @@
             line-height: 1.6;
         }
 
-        /* CTA Section */
         .cta {
             background: #fff;
             padding: 5rem 2rem;
@@ -208,7 +221,6 @@
             background: #333;
         }
 
-        /* Footer */
         footer {
             background: #000;
             color: #fff;
@@ -259,10 +271,35 @@
             color: #888;
         }
 
-        /* Responsive */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #fff;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #20ba5a;
+            transform: scale(1.1);
+        }
+
         @media (max-width: 768px) {
             .nav-links {
                 gap: 1rem;
+                font-size: 0.9rem;
             }
 
             .hero-content h1 {
@@ -276,11 +313,18 @@
             .about h2, .services h2, .cta h2 {
                 font-size: 2rem;
             }
+
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
         }
     </style>
 </head>
 <body>
-    <!-- Header -->
     <header>
         <nav>
             <div class="logo">HL</div>
@@ -293,7 +337,6 @@
         </nav>
     </header>
 
-    <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
             <h1>Connecting Global Companies with Skilled Virtual & On-Site Talent</h1>
@@ -302,58 +345,55 @@
         </div>
     </section>
 
-    <!-- About Section -->
     <section id="about" class="about">
         <h2>About HL Virtual Solutions</h2>
-        <p>HL Virtual Solutions is a global consulting company specialized in administrative and commercial assistance. We connect qualified professionals with companies across the United States and worldwide, providing seamless integration and exceptional service quality.</p>
+        <p>HL Virtual Solutions is a global consulting company specialized in administrative and commercial assistance. We connect qualified professionals with companies across the United States and worldwide, providing seamless integration and exceptional service quality. Our team has extensive experience in recruitment, virtual assistance, and business operations management.</p>
     </section>
 
-    <!-- Services Section -->
     <section id="services" class="services">
         <h2>Our Services</h2>
         <div class="services-grid">
             <div class="service-card">
                 <div class="service-icon">💼</div>
                 <h3>Virtual Administrative Support</h3>
-                <p>Comprehensive remote assistance for your business operations, including scheduling, email management, and document processing.</p>
+                <p>Comprehensive remote assistance for your business operations, including scheduling, email management, and document processing. Available across different time zones.</p>
             </div>
             <div class="service-card">
                 <div class="service-icon">👥</div>
-                <h3>Hiring Consultancy</h3>
-                <p>Expert recruitment services for cleaning and maintenance staff, ensuring you find the perfect match for your needs.</p>
+                <h3>Hiring Consultancy for US Companies</h3>
+                <p>Expert recruitment services for cleaning and maintenance staff, ensuring you find qualified, reliable professionals for your US-based properties.</p>
             </div>
             <div class="service-card">
                 <div class="service-icon">📊</div>
                 <h3>Commercial Management</h3>
-                <p>Strategic support for commercial operations, sales coordination, and business development initiatives.</p>
+                <p>Strategic support for commercial operations, sales coordination, and business development initiatives tailored to international markets.</p>
             </div>
             <div class="service-card">
                 <div class="service-icon">🌐</div>
                 <h3>Remote Business Operations</h3>
-                <p>Full-scale remote operational support to keep your business running smoothly across different time zones.</p>
+                <p>Full-scale remote operational support to keep your business running smoothly across different time zones and markets.</p>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
     <section id="contact" class="cta">
         <h2>Looking for Reliable Professionals?</h2>
         <p>Let's work together to find the perfect talent for your business needs.</p>
         <a href="mailto:hisleylopess@gmail.com" class="btn btn-dark">Contact Us</a>
     </section>
 
-    <!-- Footer -->
     <footer>
         <div class="footer-content">
             <div class="footer-contact">
                 <p>📧 <a href="mailto:hisleylopess@gmail.com">hisleylopess@gmail.com</a></p>
+                <p>📱 WhatsApp: <a href="https://wa.me/557598291578" target="_blank" rel="noopener">+55 75 98291-5785</a></p>
             </div>
             <div class="footer-flags">
                 🇧🇷 🇺🇸 🌎
             </div>
             <div class="social-links">
-                <a href="https://instagram.com/hl_virtual_solutions" target="_blank">📷 Instagram</a>
-                <a href="#" target="_blank">💼 LinkedIn</a>
+                <a href="https://www.instagram.com/hl.virtualsolutions" target="_blank" rel="noopener">📷 Instagram</a>
+                <a href="https://www.linkedin.com/in/hísley-lopes-3b91b6196" target="_blank" rel="noopener">💼 LinkedIn</a>
             </div>
             <div class="copyright">
                 <p>&copy; 2025 HL Virtual Solutions. All rights reserved.</p>
@@ -361,8 +401,12 @@
         </div>
     </footer>
 
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="https://wa.me/557598291578?text=Hello!%20I'm%20interested%20in%20HL%20Virtual%20Solutions%20services" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">
+        💬
+    </a>
+
     <script>
-        // Smooth scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -376,7 +420,6 @@
             });
         });
 
-        // Add animation on scroll
         const observerOptions = {
             threshold: 0.1,
             rootMargin: '0px 0px -100px 0px'
